@@ -1,13 +1,13 @@
 # F.E.A.R. VR Mod by TheFreeMike
 
-**v1.8.5 · GOG and Steam · Free, unofficial PC VR mod**
+**v1.9.0 · GOG and Steam · Free, unofficial PC VR mod**
 
-Play the original F.E.A.R. campaign with tracked hands, physical weapon handling,
+Play the original F.E.A.R. campaign and Extraction Point (Beta) with tracked hands, physical weapon handling,
 manual reloads, body calibration and configurable comfort options. You need a
 legitimate supported copy of the game and a Windows PC capable of PC VR. The
 game is not included; this is not a standalone Quest app.
 
-[Download v1.8.5](https://github.com/thefreemike31/fear-vr/releases/tag/v1.8.5) ·
+[Download v1.9.0](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.0) ·
 [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) ·
 [Calibration](CALIBRATION.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
@@ -16,14 +16,14 @@ game is not included; this is not a standalone Quest app.
 ## Start here
 
 1. Confirm the unmodified GOG or Steam base game works on your PC.
-2. From the release's **Assets** list, download `fear-vr-v1.8.5.zip` and its
+2. From the release's **Assets** list, download `fear-vr-v1.9.0.zip` and its
    `.sha256` file. GitHub's automatic **Source code** downloads are not the mod.
 3. Verify and extract the complete ZIP. Keep **setup-files** beside
    **F.E.A.R. VR Setup.exe**.
 4. Close F.E.A.R., open Setup, select the base game's folder, then install or
    upgrade. Setup keeps saves and backs up replaced files.
 5. Connect your headset and controllers through one supported route below.
-6. Run **F.E.A.R. VR.exe** in the installed game folder, choose your desktop display mode, and select **Play in VR**.
+6. Run **F.E.A.R. VR.exe** in the installed game folder, choose your desktop display mode, and choose **F.E.A.R. (Main Game)** or **Extraction Point (Beta)** when the expansion is installed.
 
 Follow the [step-by-step installation guide](INSTALLATION.md) for runtime setup,
 checksum verification, shortcuts, upgrading, uninstalling, and recovery.
@@ -39,31 +39,18 @@ checksum verification, shortcuts, upgrading, uninstalling, and recovery.
 | Physically validated hardware | Quest 3 with Touch controllers |
 
 Meta Quest Link and Air Link are unsupported, including through SteamVR.
-Other retail executable variants, Extraction Point, Perseus Mandate, multiplayer, and
+Other retail executable variants, Perseus Mandate, multiplayer, and
 Linux/Proton are outside this release's supported scope. A controller mapping
 does not mean that hardware has been physically tested.
 
-## New in 1.8.5
+## New in 1.9
 
-- Snatch firearms from regular soldiers with an empty-hand Grip. Deliberate
-  punches, firearm strikes and thrown-gun impacts have improved responses.
-- More consistent firearm throws and releases, including in slow motion,
-  plus improved third-pistol storage and remote-charge/detonator handling.
-- Ammo collection drops a magazine while keeping the original magazine hidden.
-  Ammo pouches and the throwable holster follow the visible body consistently.
-- Optional God Mode, Infinite Ammo, Infinite Throwables, Infinite Slow Motion
-  and unlimited flashlight battery under **VR Settings > Cheats**.
-- Stronger, location-aware holster-draw wearable cues, including the drawing
-  arm, with tuned recoil/contact and slow-motion feedback.
-- Improved presentation of living enemies and attached guns in slow motion,
-  plus a lighting-update optimization that preserves the effects.
-
-Heavy combat can still hitch; this update does not guarantee a locked 90 FPS.
-This is a base-game update. The public launcher is unchanged; expansion support
-and the private launcher work are excluded.
-
-The earlier weapon visibility, tracked-aim recovery, support grip, holster-return
-and ten-language VR Settings improvements remain included.
+- Play **Extraction Point (Beta)** from the same launcher.
+- Choose **Immersive** or **Classic** in Play Style Setup, and learn the alternatives through updated tutorial cards.
+- Use **SMAA, DLAA, DLSS or FSR** in the main game with separate sharpness. In-game text stays clear when upscaling is active.
+- Try Eskess’s Improved Sights with glow dots, the fitted ASP scope, the Type-7 scope and independent dual-pistol alignment.
+- Revisit a level in either campaign from **VR Settings > Cheats > Level Select**.
+- Install or upgrade on GOG or Steam with Desktop and Start menu shortcuts. See the [full release notes](RELEASE-NOTES.md).
 
 ## Included 1.8.2 improvements
 
@@ -82,7 +69,7 @@ The additional peripherals are software-tested but physically untested.
   armor, medkit/grenade counts and a slow-motion charge/readiness meter.
 - **Sticky & Holsters:** tap Grip at a holster to draw, relax your hand while
   carrying, and tap Grip again to return the gun. Each dual pistol toggles separately.
-- **Physical Weapons (Prototype):** optional grip-held firearms, release to
+- **Physical Weapons:** optional grip-held firearms, release to
   holster/drop/throw, supported catches and either-hand use. A temporary borrowed
   gun can be used with three weapons stored; mixed firearm dual wielding is not
   supported. [Handling modes](CONTROLS.md#choose-a-weapon-handling-mode).

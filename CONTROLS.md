@@ -1,6 +1,6 @@
 # Controls and weapon handling
 
-Current guide for **v1.8.5**. Open **Controller Layouts.html** from the ZIP or
+Current guide for **v1.9.0**. Open **Controller Layouts.html** from the ZIP or
 installed **FEAR-VR-Install** folder for diagrams and default buttons for your
 detected controller profile. The launcher’s **Controls** button opens that guide.
 An emulated runtime profile can differ from the controller’s product name;
@@ -57,6 +57,16 @@ the stick to center before pushing up to jump. A double tap is not required.
 Keep explosion shake while disabling damage motion, or turn each off separately.
 The effects option also controls authored environmental camera shake.
 
+## Play Style Setup
+
+**Immersive** starts with physical weapons, body holsters, manual reloads,
+physical item pickup and swapping, and hand-over-hand climbing. **Classic**
+starts with simpler handling and is a good fit for seated play. Either preset
+can be used seated or standing. Reopen **Play Style Setup** or select
+**Replay Tutorial Cards** under **Options > VR Settings**.
+
+From **Options > VR Settings > Cheats**, choose **Level Select** to revisit a level in the current campaign. Confirm the selection to start it. Save any progress you want to keep before switching levels.
+
 ## Choose a weapon-handling mode
 
 Open **Options > VR Settings > Immersion & Interaction > Weapon Handling**.
@@ -74,7 +84,7 @@ world-anchored weapon selector is open. Release the selector to resume movement.
 continuing to hold the weapon. Press that hand's Grip again to stow from any position.
 Use body slots for selection; weapon-button cycling and the wheel are unavailable.
 
-**Physical Weapons (Prototype):** hold Grip to keep a firearm in your hand.
+**Physical Weapons:** hold Grip to keep a firearm in your hand.
 Release at a compatible free holster to store it; release elsewhere to drop or
 throw it. Catch with either hand and fire. The mode supports nine firearm types;
 mixed-weapon dual wielding is not supported. Native ammunition and damage rules

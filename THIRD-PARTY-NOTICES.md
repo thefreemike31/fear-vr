@@ -54,7 +54,24 @@ Copyright and license: `licenses/zlib.txt`. No game-language data is redistribut
 ## Eskess improved weapon sights
 
 The optional improved iron-sight geometry is contributed by **Eskess**
-(Discord: **`.eskess`**), from the F.E.A.R. VR Iron Sights v2 community patch.
-It covers AT-14 single/dual, RPL, G2A2, VK-12, HV Penetrator, Type-7 and MOD-3.
+(Discord: **`.eskess`**), from the F.E.A.R. VR Iron Sights v2 community patch and the subsequent glow-dot contribution.
+It covers AT-14 single/dual, RPL, G2A2, VK-12, HV Penetrator, Type-7, MOD-3 and MP-50.
 TheFreeMike's integration adds the Stock/Improved setting and native VR behavior
 compatibility. Original F.E.A.R. asset rights remain with their respective owners.
+
+
+## Temporal antialiasing and upscaling
+
+The main game integrates the NVIDIA DLSS SDK 310.9.16 for DLAA and DLSS.
+The NVIDIA RTX SDKs License governs the bundled object code. The complete
+license and supplement are included at **fear-vr/deploy/dlss/NVIDIA-DLSS-LICENSE.txt**.
+[NVIDIA DLSS SDK license](https://github.com/NVIDIA/DLSS/blob/v310.9.16/LICENSE.txt)
+
+AMD FidelityFX supplies FSR Quality. The complete redistribution notice,
+copyright and disclaimers accompany the binaries at
+**fear-vr/deploy/fsr/AMD-FSR-SDK-LICENSE.md**.
+
+The FSR host also includes the unmodified x64 Microsoft Visual C++ 2022
+runtime files **msvcp140.dll**, **vcruntime140.dll** and **vcruntime140_1.dll**
+(version 14.44.35211.0), under the Microsoft Visual Studio license terms.
+[Microsoft distribution terms](https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution)

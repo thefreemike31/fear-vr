@@ -1,3 +1,95 @@
+# F.E.A.R. VR 1.9
+
+Hey everyone! Extraction Point joins the main game in the same installer, and I’ve reworked first-run setup so you can choose how physical you want F.E.A.R. VR to feel. Here’s what changed since 1.8.5.
+
+## Main campaign and menus
+
+### Play Style Setup
+
+- Reworked first-run setup around **Immersive** and **Classic**. Immersive starts with manual reloads, body holsters, Physical Weapons, physical collection and weapon swapping, and manual ladder climbing. Holstering uses the hold-and-release grip behavior. The aiming indicator and repeat pickup, swap and interaction prompts start off. One-time lessons remain available.
+- Classic starts with classic weapon handling, automatic reload and collection, conventional weapon swapping and the classic ladder mode. It starts with the aiming indicator and the pickup, swap and interaction prompts enabled. The setup suggests seated play for Classic and standing for Immersive. Either preset supports either position.
+- Play position, height, turning, comfort vignette and Virtual Stock are presented in setup. Virtual Stock is offered on by default for new players. The card explains its effect when aiming a supported long gun with both hands. It can be changed separately from the preset.
+- The final review screen describes the chosen play style and gives players a route directly into VR Settings. **Play Style Setup** can be reopened later. Existing profiles keep their configuration and tutorial history until the player applies the setup again.
+- Renamed the mature **Physical Weapons (Prototype)** mode to **Physical Weapons** in the current settings UI. Mode help explains holding Grip to keep a gun, releasing near a compatible holster to store it, and releasing elsewhere to drop or throw it. It also explains the separate Grip & Holsters and Sticky choices.
+
+### Tutorial cards and gameplay messages
+
+- Expanded one-time lessons and their follow-up alternatives for manual versus automatic reload and collection, weapon handling and swapping, holsters and belt, ladder behavior, aiming, Virtual Stock and the related comfort and feedback options. Cards describe the active behavior and point players to **Options > VR Settings** to change it. Help text in Settings carries the same choices.
+- **Replay Tutorial Cards** re-enables the cards and resets their one-time lessons. Card completion is recorded after the lesson shows through its lifecycle. Returning to menus, scene changes and disabled prompts are accounted for so the lesson queue does not prematurely consume a card.
+- The updated onboarding, tutorials and settings help are available in all ten supported VR Settings languages.
+- Added a stereo message composition path after upscaling for tutorial, interaction and other supported world-space text, including subtitles. The scene still uses the selected antialiasing or upscaling mode. The message overlay preserves depth ordering and respects fade-to-black, menu and view transitions.
+- Fixed long tutorial and interaction cards so they render all their text, including the Virtual Stock lesson.
+- The **Made by TheFreeMike** mark stays visible in menus. Authored cutscene views hide it, including cinematic views using the quad presentation.
+
+### Sights, optics and calibration
+
+- Updated **Improved Sights** to Eskess’s latest community geometry and glow maps. The stock meshes and material bindings remain the Stock choice. The glow update covers the single and dual AT-14s, RPL, G2A2, VK-12, HV Penetrator, Type-7, MOD-3 and MP-50 sight assets. The MP-50 front and rear glow are handled separately from its working ammo display.
+- New profiles start with **Improved Sights**. Existing profiles keep their saved Stock or Improved choice and saved alignment. Switching versions uses the existing adjustment and may require a fresh alignment because the physical location of the sight changed. The setting is reversible.
+- Each hand of the dual-AT-14 set can now be targeted for sight alignment. The adjustment is saved for the corresponding dual-pistol slot and reapplied when rebuilding or reequipping the gun. The true single AT-14 remains independent. The dual pair’s size remains a shared setting and now applies consistently when either gun is selected. Existing grip calibration remains available.
+- The ASP scope view is fitted to the physical optic on the weapon. The glass aperture supplies its placement and the image belongs inside that optic. The Type-7 gains its original zoom function in VR with a floating scope view, matching the gun’s lack of a visible scope housing.
+- Corrected the upside-down scope image in both optics.
+
+### Campaign interaction and handling
+
+- Both campaigns offer **Options > VR Settings > Cheats > Level Select**. The list follows the campaign's own mission order, including its individual levels. Starting a selected level requires confirmation before leaving the current session.
+- Held data laptops no longer push the player through their attached monitor or similar solid pieces. The collision filter includes the relevant attached WorldModels during the hold and restores their original behavior afterward. Native data prompts and downloads retain their normal path.
+- Corrected the right support hand on the left pistol of a dual set by using that pistol’s own model frame. This is separate from the per-hand sight calibration fix.
+- Holstered guns, ammo pouches and idle gear previews follow body and authored camera state across cutscenes. They hide where the scene requires it and return when control comes back.
+- Improved Virtual Stock engagement on supported shoulder-fired weapons. Users can tune a new saved **Aim Smoothing** slider in **Aiming & Crosshair**, from 0% for the existing direct response up to 100% for heavy damping.
+- Added or refined authored manual reload contact poses for pistol magazines, rifle magazines, shotgun shells and SMG handling. The assault-rifle charging grab follows the exposed side of the bolt with a modest position correction and preserves the tracked wrist angle. The alternative ASP bolt contact retains its geometry fallback.
+- Fixed Classic Sticky so the free off hand can reach and take a chest grenade while the firing hand continues firing.
+- Added **One-Shot Headshots** as an opt-in single-player VR cheat. A direct, server-confirmed head hit can kill ordinary hostile Replica soldiers and ATC guards in one shot. Normal hits, scripted actors and campaign exceptions stay on their native damage paths.
+
+## Main-game graphics and performance
+
+### New display options
+
+- **SMAA** adds a spatial antialiasing option. The main game also offers **DLAA**, **DLSS Quality**, **DLSS Performance** and **FSR Quality** in the same settings family. DLAA and DLSS require supported NVIDIA hardware. FSR is supplied through AMD FidelityFX.
+- Added independently adjustable sharpness with a true zero setting. Players can tune the amount separately from the selected AA mode. Existing profiles keep their saved choice.
+- Temporal input runs per eye and accounts for headset motion and supported moving geometry. Depth and motion data are aligned with the eye crop. Runtime setup and transitions can fall back safely when a temporal mode is unavailable.
+- The ZIP includes the upscaling runtimes and their license notices. See [third-party notices](https://github.com/thefreemike31/fear-vr/blob/main/THIRD-PARTY-NOTICES.md).
+
+### Rendering and performance
+
+- Reused compatible lighting preparation across the stereo eyes while retaining their separate view-dependent draws. This reduces repeated light and volumetric preparation on the measured compatible path.
+- Bounded repeated scene copies used by tracers.
+- Preserved normal shadows, smoke, particles and authored effects. The broad heavy-combat and shadow-cost reports remain open, including the Alice Wade office/elevator interval and the reported Reverb G2/Oasis setup.
+
+## Extraction Point Beta 4
+
+### New to public 1.8.5 players
+
+- Play the **Extraction Point** single-player campaign in VR through the same launcher. The launcher shows **F.E.A.R. (Main Game)** and **Extraction Point (Beta)** when a supported expansion is installed. Setup uses the games and archives already owned and installed by the player. The expansion keeps its own VR profile and save directory.
+- Includes the private beta campaign’s carried-forward VR handling, body and weapon support, and the earlier performance work. Beta 3 brought in the main 1.8.5-era gameplay foundation, including body-following ammo pouches, holster/draw feedback and persistent stripped-magazine behavior.
+- The earlier beta enabled Steam’s verified large-address memory profile for Extraction Point, backed up its exact original executable, and kept the original on GOG. The Beta 4 lineage retains restored player and enemy laser effects, corrected Shadow Creature shadow treatment, fallback labels and help for display-menu Text Size, and menu-only creator branding. The expansion menu drops the unsupported multiplayer entry.
+- The laser carbine now aligns its beam with the authored firing direction and uses updated grip alignment. Insert its replacement battery at the fore-end for manual reload. It can be released, dropped, thrown, caught and reequipped. The support-hand latch works with the corrected weapon pose.
+- Earlier private-beta updates also addressed specific Church 01 and Office 01 load failures and delayed controllers.
+- Beta 3 Hotfix 1 handles Windows error 740 on Steam by requesting administrator approval and retrying startup if approved. Cancelling ends the attempt safely. That hotfix also allows the exact GOG Support DirectInput fix on supported GOG installs and preserves it.
+- Beta 4 corrects display reset parameters passed to Direct3D when a fullscreen request turns into a windowed reset. This addressed the small black menu window.
+- **Main-game features only in 1.9:** SMAA, DLAA, DLSS, FSR, the new Play Style Setup and tutorial cards, post-upscaling text, the scope changes, and the new glow-dot sight set. Extraction Point uses its Beta 4 renderer and sight assets. Both campaigns get Level Select under Cheats.
+
+### Expansion issues still open
+
+- The separate Steam startup failure reported after the Beta 3 elevation retry has no confirmed diagnosis or fix. Beta 4’s display-reset correction covers a different symptom.
+- Minigun ammo handling and effects that continue after firing are still open in this build.
+- Auto-turret deployment and use, the enemy stun from a melee door bash, and some warehouse rifle pickups remain open.
+- Over-the-shoulder retrieval, blocked-space traversal and occasional combat judder still need work. This release covers the single-player F.E.A.R. and Extraction Point campaigns.
+
+## Setup, upgrading and recovery
+
+- One installer supports fresh GOG and Steam installs, base-game-only installs, and a combined upgrade when Extraction Point is present. Select the main F.E.A.R. folder containing `FEAR.exe`. The launcher detects the packaged expansion within it.
+- Setup upgrades both campaigns and keeps your saves and VR profiles. It backs up edited managed files, such as wrapper INIs, under `FEAR-VR-Install/preserved-files` before replacing them.
+- Setup creates Desktop and Start menu shortcuts aimed at the shared launcher. Upgrades reuse the appropriate links. Separate GOG/Steam roots can have separate links. Uninstall removes the shortcut Setup owns.
+- Setup preserves the original GOG startup graphics and DirectInput wrappers. Steam keeps its own startup and input setup. Uninstall restores the original files that Setup manages.
+
+## Download and install
+
+Open the [1.9 release page](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.0) and download the ZIP and checksum from Assets. Extract everything, keep the setup-files folder beside **F.E.A.R. VR Setup.exe**, and select the folder containing **FEAR.exe**. You can upgrade directly from public 1.8.5 or Extraction Point Beta 4 on GOG or Steam. Setup builds the sight assets from your own installed game data automatically.
+
+Thanks to everyone who tested the betas and sent feedback, and to **Eskess** for the updated sights and glow maps!
+
+---
+
 # F.E.A.R. VR v1.8.5
 
 - **Disarm and fight:** snatch regular soldiers' firearms with an empty-hand

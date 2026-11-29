@@ -1,5 +1,14 @@
 # The road to F.E.A.R. VR by TheFreeMike
 
+## v1.9.0
+
+Extraction Point enters the public release as a beta. The main game gains
+Immersive and Classic setup, expanded tutorial cards, new optics and sights,
+SMAA, DLAA, DLSS and FSR, and a separate world-message composition pass.
+Both campaigns get Level Select under Cheats. The unified installer adds
+Desktop and Start menu shortcuts and supports direct GOG and Steam upgrades
+from 1.8.5 and Beta 4. See [Beta 4 scope and open issues](KNOWN-LIMITATIONS.md#extraction-point-beta-4).
+
 ## v1.8.5 - November 14, 2026
 
 Base-game interaction update: soldier disarming, deliberate melee, thrown-gun

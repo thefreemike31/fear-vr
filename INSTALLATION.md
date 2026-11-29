@@ -1,6 +1,6 @@
 # Installation, updates, and recovery
 
-Current instructions for **v1.8.5**, covering the original GOG and Steam base game.
+Current instructions for **v1.9.0**, covering the original GOG and Steam game and the optional Extraction Point beta.
 Install the complete package using Setup; existing users choose **Upgrade**.
 Saves, calibration, language backups and tutorial progress are preserved. Keep
 your own save backups and do not mix DLLs from different releases.
@@ -19,18 +19,18 @@ from an unrelated patch or mod to get past that check.
 
 For a clean baseline, start with a separate unmodified GOG or Steam installation rather
 than combining graphics wrappers, audio replacements, or other mods. Keep
-your normal save backups. This release covers the original single-player campaign.
+your normal save backups. Setup targets the main game folder and adds Extraction Point VR support when the supported expansion is present.
 
 ## Download and verify
 
 1. Open [GitHub Releases](https://github.com/thefreemike31/fear-vr/releases/latest).
-2. Expand **Assets** if needed. Download **fear-vr-v1.8.5.zip** and
-   **fear-vr-v1.8.5.zip.sha256**. Ignore GitHub's automatic Source code archives.
+2. Expand **Assets** if needed. Download **fear-vr-v1.9.0.zip** and
+   **fear-vr-v1.9.0.zip.sha256**. Ignore GitHub's automatic Source code archives.
 3. Open the `.sha256` file in Notepad. Its first 64 characters are the expected hash.
 4. In the folder containing the ZIP, open PowerShell and run:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath '.\fear-vr-v1.8.5.zip'
+   Get-FileHash -Algorithm SHA256 -LiteralPath '.\fear-vr-v1.9.0.zip'
    ```
 
 5. Compare all 64 characters. Letter case does not matter. A mismatch means
@@ -52,7 +52,8 @@ protection enabled and follow [download troubleshooting](TROUBLESHOOTING.md#down
    game folder** if detection selected the wrong copy.
 4. Select **Install F.E.A.R. VR** or **Upgrade F.E.A.R. VR**. Supported older releases can be
    upgraded directly; uninstalling first is not required.
-5. Wait for the success message. Setup does not start the game.
+5. Wait for the success message. Setup creates Desktop and Start menu shortcuts.
+6. Open **F.E.A.R. VR** and choose the main campaign or **Extraction Point (Beta)**. Both public 1.8.5 and Expansion Beta 4 can be upgraded directly. The expansion keeps its VR data in `FEARXP/fearvr-user-data`. See [Beta 4 scope and open issues](KNOWN-LIMITATIONS.md#extraction-point-beta-4).
 
 If Windows denies writes to a protected game folder, close Setup and use
 **Run as administrator** on the same Setup executable. Keep the error text if
@@ -64,6 +65,8 @@ Setup backs up replaced files and preserves modified managed files under
 
 On Steam, Setup also manages the included input polling fix. GOG does not receive
 that input DLL. Keep the original installation's recovery files when upgrading.
+
+Setup prepares the sight assets from the game files you already have. Your VR sight choice and calibration carry over.
 
 ## VR menu language
 
@@ -227,7 +230,7 @@ return as a fallback. The mirror closes when the game ends. The fixed blank-wind
 issue is separate from a previously observed native exit crash; see
 [troubleshooting](TROUBLESHOOTING.md#obs-capture-window).
 
-The owner accepted the new mirror, Alt-Tab and window shutdown. Check your own short recording before a long session.
+Check desktop mirroring, Alt-Tab and audio with a short recording before a long session.
 
 ## Launcher language
 
@@ -253,7 +256,7 @@ The reader supports the original InstallShield cabinet layout; incomplete,
 modified, split or different-format media can be refused. No language whitelist
 is imposed. You supply the ISO and patch; no game-language data is included.
 
-1. Close F.E.A.R. and install/upgrade the VR mod to **v1.8.5**.
+1. Close F.E.A.R. and install/upgrade the VR mod to **v1.9.0**.
 2. Insert your original language DVD, or right-click its ISO in Windows and
    choose **Mount**. It must appear as a DVD drive. Eject other F.E.A.R. discs so
    only the intended language is mounted; keep all cabinet files available.

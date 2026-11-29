@@ -1,6 +1,6 @@
 # Calibration and body fit
 
-Current guide for **v1.8.5**. Open **Options > VR Settings > Calibration & Body Fit**.
+Current guide for **v1.9.0**. Open **Options > VR Settings > Calibration & Body Fit**.
 The main menu opens the included calibration room; during a campaign you stay
 in the current level. Settings belong to your profile. Calibration does not
 replace campaign saves or Continue, and upgrading does not require Reset All.
@@ -119,12 +119,10 @@ settings are separate from grip position, weapon size and sight alignment.
 
 ## Stock and Improved Sights
 
-Improved Sights by **Eskess (Discord: `.eskess`)** are **off by default** to avoid
-changing the sight picture underneath your saved aim calibration. We highly
-encourage trying them, followed by recalibration for the version you choose.
+Improved Sights by **Eskess (Discord: `.eskess`)** include the latest geometry and glow dots. New profiles start with **Improved**. Existing profiles keep the saved sight choice and alignment.
 
 1. Open **Options > VR Settings > Aiming & Crosshair > Weapon Sights**.
-2. Select **Improved** and back out to save. Stock is the default. The selection
+2. Select **Improved** and back out to save. The selection
    applies without restarting; finish an active reload or pump before it changes.
 3. Open **Calibration & Body Fit > Advanced Sight Alignment**. It displays the
    selected Stock/Improved model and label as you cycle weapons. Weapons outside
@@ -132,10 +130,10 @@ encourage trying them, followed by recalibration for the version you choose.
 4. Recalibrate the affected weapons using the target/capture instructions, then
    check aiming during play. Grips, support hands and reload controls stay the same.
 
-Supported weapons are AT-14 (single and dual), RPL, G2A2, VK-12, HV Penetrator,
-Type-7 and MOD-3; ASP and cannon retain their original geometry. Alignment saves
-are per weapon/hand and **shared between sight versions**, not two independent
-presets. Switching back does not restore an older calibration: check/recalibrate
+Supported sight assets include the AT-14, RPL, G2A2, VK-12, HV Penetrator,
+Type-7, MOD-3 and MP-50. Cycle to each dual pistol individually to set its
+sight alignment. The dual pair shares its size setting. Alignment is shared
+between sight versions. Switching back does not restore an older calibration: check/recalibrate
 for the sight version you keep. Upgrade does not erase calibration or require a
 Reset All. Previously saved preview-build sight preferences are preserved.
 

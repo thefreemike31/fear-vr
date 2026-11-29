@@ -1,14 +1,13 @@
 # Known limitations
 
-Current scope for **v1.8.5**. [Release notes](RELEASE-NOTES.md) cover what changed;
+Current scope for **v1.9.0**. [Release notes](RELEASE-NOTES.md) cover what changed;
 [development history](https://github.com/thefreemike31/fear-vr/blob/main/HISTORY.md)
 holds earlier milestones. These limits apply even when installation checks pass.
 
 ## Game, headset and runtime support
 
 - Supported game copies are the verified GOG and original Steam base-game
-  single-player campaigns on Windows 10/11. Other executable variants,
-  expansions, multiplayer and Linux/Proton are outside the supported scope.
+  single-player campaigns on Windows 10/11, with Extraction Point offered in beta. Perseus Mandate, multiplayer, other executable variants and Linux/Proton are outside supported scope.
 - **Quest 3 with Touch controllers** is the physical validation baseline.
   Other headsets, controller profiles and wide/canted displays are experimental.
   A listed mapping is not evidence that the hardware has been tested.
@@ -37,7 +36,7 @@ holds earlier milestones. These limits apply even when installation checks pass.
 
 ## Weapons, body and interaction
 
-- **Physical Weapons (Prototype)** is optional. Its nine firearm types use
+- **Physical Weapons** is optional. Its nine firearm types use
   hold-Grip and release-to-store/drop rules. Mixed firearm dual wielding is not
   supported. Release a borrowed pistol before reloading or switching the temporary
   pair; stow or release held physical guns before selecting another weapon.
@@ -49,8 +48,7 @@ holds earlier milestones. These limits apply even when installation checks pass.
   transition has been individually verified. Native locks/scripts still apply.
   The reported Blindside underwater tunnel has not been reproduced and verified
   in a headset. Keep save backups and report the exact location/action.
-- Improved Sights by Eskess cover seven weapon types and are off by default.
-  Sight alignment is shared between Stock/Improved; recalibrate after switching.
+- Improved Sights start enabled for new profiles. Existing profiles keep their saved choice. Sight alignment is shared between Stock and Improved.
 - Optional Flashlight Shadows is experimental and off by default. Detached
   hands do not cast those shadows. Optional View Width is experimental framing;
   native headset projection is retained. Start at 100% View Width.
@@ -79,15 +77,12 @@ holds earlier milestones. These limits apply even when installation checks pass.
 - Files are unsigned. SHA-256 confirms identity, not universal antivirus approval.
   Developer Level Select, SDK tools, symbols and personal credentials do not ship.
 
-## Validation scope
 
-The accepted development checkpoints cover thrown firearms, disarming/melee,
-cheats, body/pouch placement, wearable tuning and ammo-strip presentation.
-Owner reports do not enumerate every firearm, scene, edition or hardware setup.
-The lighting cache was retained by request; a causal FPS gain was not established.
+## Extraction Point Beta 4
 
-The public client excludes developer menus and profiling. Fresh-install,
-upgrade and launcher-preflight checks are separate from headset gameplay;
-owner acceptance does not establish exhaustive public-package coverage.
-Expansion support and the private launcher are excluded. The public launcher retains its v1.8.3 bytes.
-Earlier translation and peripheral-hardware testing limits remain in force.
+- The expansion uses the Beta 4 renderer. Main-game SMAA, DLAA, DLSS, FSR, post-upscaling text, the new Play Style Setup and tutorial cards, scope changes and glow-dot sights apply to the main game. Both campaigns include Level Select under **VR Settings > Cheats**.
+- A separate Steam startup failure reported after the elevation retry remains open. The Beta 4 display reset fix addresses a black menu after a display change.
+- Minigun ammo handling and effects that continue after firing, deployment and use of the auto-turret, melee door-bash stun, and some warehouse rifle pickups remain open.
+- Over-the-shoulder retrieval, blocked-space traversal and occasional combat judder remain open.
+
+Quest 3 with Touch is the physical validation baseline. Installer checks cover original GOG and Steam startup files, fresh setup and upgrades, and rollback. Expansion headset coverage varies by level and setup.
