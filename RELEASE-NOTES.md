@@ -15,7 +15,9 @@ Hey everyone! This is the last time you'll need to download the F.E.A.R. VR laun
 
 ## Install v1.9.1
 
-Download **fear-vr-v1.9.1.zip** and the matching **.sha256** file from the [v1.9.1 release](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.1). Extract the full ZIP, close the game and launcher, then run **F.E.A.R. VR Setup.exe** and select your GOG or Steam base game folder. Choose **Upgrade** if you already have the mod. Setup preserves saves and settings.
+Download **fear-vr-v1.9.1.zip** from the [v1.9.1 release](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.1). Extract the full ZIP, close the game and launcher, then run **F.E.A.R. VR Setup.exe** and select your GOG or Steam base game folder. Choose **Upgrade** if you already have the mod. Setup preserves saves and settings.
+
+The **.sha256** file is for an [optional download safety check](https://github.com/thefreemike31/fear-vr/blob/main/INSTALLATION.md#optional-verify-the-download). You can install and launch with the ZIP alone.
 
 ---
 
@@ -105,7 +107,7 @@ Hey everyone! Extraction Point joins the main game in the same installer, and Iâ
 
 ## Download and install
 
-Open the [1.9 release page](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.0) and download the ZIP and checksum from Assets. Extract everything, keep the setup-files folder beside **F.E.A.R. VR Setup.exe**, and select the folder containing **FEAR.exe**. You can upgrade directly from public 1.8.5 or Extraction Point Beta 4 on GOG or Steam. Setup builds the sight assets from your own installed game data automatically.
+Open the [1.9 release page](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.0) and download the ZIP from Assets. Extract everything, keep the setup-files folder beside **F.E.A.R. VR Setup.exe**, and select the folder containing **FEAR.exe**. You can upgrade directly from public 1.8.5 or Extraction Point Beta 4 on GOG or Steam. Setup builds the sight assets from your own installed game data automatically.
 
 Thanks to everyone who tested the betas and sent feedback, and to **Eskess** for the updated sights and glow maps!
 
@@ -143,7 +145,7 @@ hardware coverage. Existing loading and late-Quit limits remain.
 
 ## Update
 
-Download **fear-vr-v1.8.5.zip** and its checksum, extract the complete ZIP, keep
+Download **fear-vr-v1.8.5.zip**, extract the complete ZIP, keep
 **setup-files** beside Setup, and choose **Setup > Upgrade**. Saves, calibration
 and wearable strengths are preserved. v1.8.3 remains the previous public release
 and rollback. GitHub's automatic Source code archives are not the mod.
@@ -249,7 +251,7 @@ not physically tested by the author. See [wearable setup](INSTALLATION.md#bhapti
 
 ## Updating
 
-Download **fear-vr-v1.8.3.zip** from Assets below, verify its `.sha256`, extract the complete ZIP and use **Setup > Upgrade**. Keep **setup-files** beside Setup. Saves and calibration are preserved; no blanket profile reset is required. GitHub's automatic Source code downloads are not the mod.
+Download **fear-vr-v1.8.3.zip** from Assets below, extract the complete ZIP and use **Setup > Upgrade**. Keep **setup-files** beside Setup. Saves and calibration are preserved; no blanket profile reset is required. GitHub's automatic Source code downloads are not the mod.
 
 Improved Sights by **Eskess** remain optional and off by default; recalibrate sight alignment after switching.
 

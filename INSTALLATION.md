@@ -7,7 +7,7 @@ your own save backups and do not mix DLLs from different releases.
 
 **Video walkthrough:** [Full Calibrations & Settings Guide by TheFreeMike](https://www.youtube.com/watch?v=BUJLpW-l5yI), with chapter navigation.
 
-[Download and verify](#download-and-verify) · [Install or upgrade](#install-or-upgrade) · [Connect the headset](#connect-the-headset) · [bHaptics wearables](#bhaptics-wearables) · [Recording with OBS](#recording-with-obs) · [Import game text and voices](#import-game-text-and-voices)
+[Download](#download) · [Install or upgrade](#install-or-upgrade) · [Connect the headset](#connect-the-headset) · [bHaptics wearables](#bhaptics-wearables) · [Recording with OBS](#recording-with-obs) · [Import game text and voices](#import-game-text-and-voices)
 
 ## Before installing
 
@@ -21,22 +21,15 @@ For a clean baseline, start with a separate unmodified GOG or Steam installation
 than combining graphics wrappers, audio replacements, or other mods. Keep
 your normal save backups. Setup targets the main game folder and adds Extraction Point VR support when the supported expansion is present.
 
-## Download and verify
+<a id="download-and-verify"></a>
+
+## Download
 
 1. Open [GitHub Releases](https://github.com/thefreemike31/fear-vr/releases/latest).
-2. Expand **Assets** if needed. Download **fear-vr-v1.9.1.zip** and
-   **fear-vr-v1.9.1.zip.sha256**. Ignore GitHub's automatic Source code archives.
-3. Open the `.sha256` file in Notepad. Its first 64 characters are the expected hash.
-4. In the folder containing the ZIP, open PowerShell and run:
-
-   ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath '.\fear-vr-v1.9.1.zip'
-   ```
-
-5. Compare all 64 characters. Letter case does not matter. A mismatch means
-   stop and download again from the official release.
-6. Right-click the ZIP, choose **Extract All**, and extract it into a new folder.
-   Do not run Setup inside the ZIP. Do not merge it into an older extracted package.
+2. Expand **Assets** and download **fear-vr-v1.9.1.zip**. Ignore GitHub's automatic
+   Source code archives.
+3. Right-click the ZIP, choose **Extract All**, and extract it into a new folder.
+   Do not run Setup inside the ZIP or merge files into an older extracted copy.
 
 An unsigned-publisher/SmartScreen reputation message is different from a named
 antivirus detection. If a threat is reported or a file is quarantined, keep
@@ -77,6 +70,21 @@ Setup prepares the sight assets from the game files you already have. Your VR si
    the download and starts Setup, which also replaces the launcher when needed.
 4. If an update file disappears or Windows Security blocks it, follow
    [launcher update troubleshooting](TROUBLESHOOTING.md#launcher-update-was-interrupted).
+
+## Optional: verify the download
+
+You can install and launch with the ZIP alone. To check that your manual download
+matches the published file, you can also download **fear-vr-v1.9.1.zip.sha256**.
+Open it in Notepad and run this in PowerShell from the folder containing the ZIP.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.ear-vr-v1.9.1.zip'
+```
+
+Compare the 64-character result with the first 64 characters of the checksum
+file. Letter case does not matter. If the values differ, discard that ZIP and
+download a fresh copy from the official release. The launcher's automatic
+updater performs its own download check.
 
 ## VR menu language
 

@@ -16,9 +16,9 @@ game is not included; this is not a standalone Quest app.
 ## Start here
 
 1. Confirm the unmodified GOG or Steam base game works on your PC.
-2. From the release's **Assets** list, download `fear-vr-v1.9.1.zip` and its
-   `.sha256` file. GitHub's automatic **Source code** downloads are not the mod.
-3. Verify and extract the complete ZIP. Keep **setup-files** beside
+2. From the release's **Assets** list, download `fear-vr-v1.9.1.zip`. GitHub's
+   automatic **Source code** downloads are not the mod.
+3. Extract the complete ZIP. Keep **setup-files** beside
    **F.E.A.R. VR Setup.exe**.
 4. Close F.E.A.R., open Setup, select the base game's folder, then install or
    upgrade. Setup keeps saves and backs up replaced files.
@@ -26,7 +26,10 @@ game is not included; this is not a standalone Quest app.
 6. Run **F.E.A.R. VR.exe** in the installed game folder, choose your desktop display mode, and choose **F.E.A.R. (Main Game)** or **Extraction Point (Beta)** when the expansion is installed.
 
 Follow the [step-by-step installation guide](INSTALLATION.md) for runtime setup,
-checksum verification, shortcuts, upgrading, uninstalling, and recovery.
+shortcuts, upgrading, uninstalling, and recovery.
+
+The separate `.sha256` file is for an [optional download safety check](INSTALLATION.md#optional-verify-the-download).
+You can install and launch from the ZIP alone.
 
 ## Supported setup
 

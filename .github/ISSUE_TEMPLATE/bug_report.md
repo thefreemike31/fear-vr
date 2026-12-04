@@ -11,7 +11,7 @@ Do not post private paths, crash dumps, original game files, or credentials.
 
 **Version and installation**
 - Mod author / original download URL (support here covers TheFreeMike releases):
-- Mod version and ZIP checksum verified:
+- Mod version and ZIP checksum result (optional):
 - Fresh install or upgrade (previous version):
 - Edition (GOG or Steam), and unmodified base game works without VR: yes / no / not checked
 

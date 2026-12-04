@@ -11,7 +11,7 @@ maintained separately. Old release notes describe historical behavior.
 
 1. Use the verified GOG or Steam base game on Windows 10/11. Confirm it works without
    the VR mod. The verified Extraction Point expansion is available in beta when installed in the main game folder.
-2. Verify the official ZIP's SHA-256 and extract the entire archive into a new
+2. Download the official ZIP and extract the entire archive into a new
    folder. Keep **setup-files** beside Setup. See [the download steps](INSTALLATION.md#download-and-verify).
 3. Use **F.E.A.R. VR.exe** in the installed game folder. A store shortcut or
    **FEAR.exe** can start the flat game instead.
@@ -89,7 +89,7 @@ exclude an entire drive, all Downloads, or every EXE/DLL, and leave protection
 enabled. Remove the temporary extraction-folder exclusion after installation;
 you can remove any exclusion from the same screen when it is no longer needed.
 
-The `.sha256` file and `Get-FileHash` only verify the ZIP; they do not restore
+Manual checksum comparison is an optional download check. The `.sha256` file and `Get-FileHash` verify the ZIP; they do not restore
 missing files. An unsigned-publisher/SmartScreen warning is a separate issue.
 If you are still stuck, the threat name and affected path are useful in a
 GitHub issue, but no extra report is needed once your problem is solved.
@@ -637,7 +637,7 @@ Search [existing GitHub Issues](https://github.com/thefreemike31/fear-vr/issues)
 then open one issue per distinct problem:
 
 ```text
-F.E.A.R. VR version and ZIP checksum verified:
+F.E.A.R. VR version and ZIP checksum result (optional):
 Fresh install or upgrade (from which version):
 Edition (GOG or Steam), and unmodified base game works without VR: yes / no / not checked
 Headset and controllers:
