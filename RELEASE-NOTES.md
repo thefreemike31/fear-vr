@@ -1,3 +1,24 @@
+# F.E.A.R. VR v1.9.1
+
+Hey everyone! This is the last time you'll need to download the F.E.A.R. VR launcher manually. Install v1.9.1 once, and future releases will appear in the launcher with an **Update** button and a short rundown of what's new.
+
+## Launcher summary
+
+- Install v1.9.1 once to get future updates in the launcher.
+- Fixed the Classic Sticky weapon wheel and strengthened TactVisor head hits.
+
+## Changes
+
+- **Launcher updates.** Open **F.E.A.R. VR** to check GitHub for a new public release. When one is available, **Update** lights up. One click downloads and verifies the release, then runs the upgrade, including the launcher itself when needed. If Windows Security blocks or removes a file, the updater points you to Protection history and tells you whether it stopped early or restored the previous installation.
+- **Classic Sticky weapon wheel.** The main campaign wheel shows up to three carried weapons plus **Unarmed** again. The fix also applies when loading older saves.
+- **bHaptics TactVisor.** Head-hit feedback in the main campaign now uses a longer pulse so hits are easier to feel.
+
+## Install v1.9.1
+
+Download **fear-vr-v1.9.1.zip** and the matching **.sha256** file from the [v1.9.1 release](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.1). Extract the full ZIP, close the game and launcher, then run **F.E.A.R. VR Setup.exe** and select your GOG or Steam base game folder. Choose **Upgrade** if you already have the mod. Setup preserves saves and settings.
+
+---
+
 # F.E.A.R. VR 1.9
 
 Hey everyone! Extraction Point joins the main game in the same installer, and I’ve reworked first-run setup so you can choose how physical you want F.E.A.R. VR to feel. Here’s what changed since 1.8.5.

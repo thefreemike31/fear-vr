@@ -1,13 +1,13 @@
 # F.E.A.R. VR Mod by TheFreeMike
 
-**v1.9.0 · GOG and Steam · Free, unofficial PC VR mod**
+**v1.9.1 · GOG and Steam · Free, unofficial PC VR mod**
 
 Play the original F.E.A.R. campaign and Extraction Point (Beta) with tracked hands, physical weapon handling,
 manual reloads, body calibration and configurable comfort options. You need a
 legitimate supported copy of the game and a Windows PC capable of PC VR. The
 game is not included; this is not a standalone Quest app.
 
-[Download v1.9.0](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.0) ·
+[Download v1.9.1](https://github.com/thefreemike31/fear-vr/releases/tag/v1.9.1) ·
 [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) ·
 [Calibration](CALIBRATION.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
@@ -16,7 +16,7 @@ game is not included; this is not a standalone Quest app.
 ## Start here
 
 1. Confirm the unmodified GOG or Steam base game works on your PC.
-2. From the release's **Assets** list, download `fear-vr-v1.9.0.zip` and its
+2. From the release's **Assets** list, download `fear-vr-v1.9.1.zip` and its
    `.sha256` file. GitHub's automatic **Source code** downloads are not the mod.
 3. Verify and extract the complete ZIP. Keep **setup-files** beside
    **F.E.A.R. VR Setup.exe**.
@@ -42,6 +42,14 @@ Meta Quest Link and Air Link are unsupported, including through SteamVR.
 Other retail executable variants, Perseus Mandate, multiplayer, and
 Linux/Proton are outside this release's supported scope. A controller mapping
 does not mean that hardware has been physically tested.
+
+## New in 1.9.1
+
+Install v1.9.1 manually once. After that, open **F.E.A.R. VR** and click **Update**
+when a new release is available. The launcher shows a short summary and updates
+the mod and launcher in one step. This release also restores the three-weapon
+limit plus **Unarmed** in the Classic Sticky wheel and makes TactVisor head hits
+easier to feel in the main campaign.
 
 ## New in 1.9
 

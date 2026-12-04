@@ -1,4 +1,4 @@
-# Troubleshooting F.E.A.R. VR v1.9.0
+# Troubleshooting F.E.A.R. VR v1.9.1
 
 Start with the checks below, then use the section matching the actual symptom.
 Current [installation](INSTALLATION.md), [controls](CONTROLS.md),
@@ -23,6 +23,7 @@ maintained separately. Old release notes describe historical behavior.
 
 | Symptom | Start here |
 | --- | --- |
+| Launcher reports a blocked or missing update file | [Launcher update was interrupted](#launcher-update-was-interrupted) |
 | Defender blocks the mod, or Setup says a file is missing | [Allow the official mod](#download-or-antivirus-problem) |
 | Install/upgrade/recovery error | [Setup](#setup-stops-or-recovery-fails) |
 | Launcher error or monitor-only game | [Startup](#launcher-error-or-game-only-on-the-monitor) |
@@ -48,6 +49,16 @@ Typical symptoms include a disappearing ZIP or launcher, or Setup reporting
 Antivirus can interfere with both the extracted package and the temporary copy
 Setup creates inside the game folder. These errors alone do not prove antivirus
 is responsible.
+
+### Launcher update was interrupted
+
+If the updater says a file was blocked or disappeared during an update, open
+**Windows Security > Virus & threat protection > Protection history** and check
+for a detection at the same time with the matching filename. A missing-file
+message can have other causes. Keep protection enabled and save the exact error
+text. The updater explains whether it stopped before installing or rolled back
+changes. If there is no detection and retrying fails, use the verified ZIP and
+Setup from the official release page.
 
 ### Allow the official mod in Windows Defender
 
@@ -107,7 +118,7 @@ open a GitHub issue. Do not delete state/receipt files or recovery snapshots.
 
 The original GOG input wrapper is required and is preserved by the current
 installer. Its presence does not mean another mod is installed. An obsolete
-installer may reject it; use the complete **v1.9.0** package.
+installer may reject it; use the complete **v1.9.1** package.
 
 If you moved your original file to bypass that warning, close F.E.A.R., restore
 that same `dinput8.dll` to the GOG game folder and install v1.9.0. If it is lost,
@@ -524,7 +535,7 @@ files or removes the input DLL when Setup created it.
 ## Language import and reset
 
 Follow the [complete tutorial](INSTALLATION.md#import-game-text-and-voices).
-Use the current **v1.9.0** package; obsolete import restrictions do not apply.
+Use the current **v1.9.1** package; obsolete import restrictions do not apply.
 Use your original language DVD/ISO and the **1.08 patch in that same language**.
 All language editions are intended to work in theory; only Spanish is officially
 tested. Other languages are not rejected merely for being non-Spanish.

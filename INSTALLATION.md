@@ -1,7 +1,7 @@
 # Installation, updates, and recovery
 
-Current instructions for **v1.9.0**, covering the original GOG and Steam game and the optional Extraction Point beta.
-Install the complete package using Setup; existing users choose **Upgrade**.
+Current instructions for **v1.9.1**, covering the original GOG and Steam game and the optional Extraction Point beta.
+Install v1.9.1 once using Setup. Existing users choose **Upgrade**. Future releases can be installed from [the launcher](#update-from-the-launcher).
 Saves, calibration, language backups and tutorial progress are preserved. Keep
 your own save backups and do not mix DLLs from different releases.
 
@@ -24,13 +24,13 @@ your normal save backups. Setup targets the main game folder and adds Extraction
 ## Download and verify
 
 1. Open [GitHub Releases](https://github.com/thefreemike31/fear-vr/releases/latest).
-2. Expand **Assets** if needed. Download **fear-vr-v1.9.0.zip** and
-   **fear-vr-v1.9.0.zip.sha256**. Ignore GitHub's automatic Source code archives.
+2. Expand **Assets** if needed. Download **fear-vr-v1.9.1.zip** and
+   **fear-vr-v1.9.1.zip.sha256**. Ignore GitHub's automatic Source code archives.
 3. Open the `.sha256` file in Notepad. Its first 64 characters are the expected hash.
 4. In the folder containing the ZIP, open PowerShell and run:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath '.\fear-vr-v1.9.0.zip'
+   Get-FileHash -Algorithm SHA256 -LiteralPath '.\fear-vr-v1.9.1.zip'
    ```
 
 5. Compare all 64 characters. Letter case does not matter. A mismatch means
@@ -67,6 +67,16 @@ On Steam, Setup also manages the included input polling fix. GOG does not receiv
 that input DLL. Keep the original installation's recovery files when upgrading.
 
 Setup prepares the sight assets from the game files you already have. Your VR sight choice and calibration carry over.
+
+## Update from the launcher
+
+1. Close the game and open the installed **F.E.A.R. VR** launcher.
+2. When a newer public release is available, **Update** lights up and the
+   launcher shows a short summary of the changes.
+3. Click **Update** and wait for the upgrade to finish. The launcher verifies
+   the download and starts Setup, which also replaces the launcher when needed.
+4. If an update file disappears or Windows Security blocks it, follow
+   [launcher update troubleshooting](TROUBLESHOOTING.md#launcher-update-was-interrupted).
 
 ## VR menu language
 
@@ -256,7 +266,7 @@ The reader supports the original InstallShield cabinet layout; incomplete,
 modified, split or different-format media can be refused. No language whitelist
 is imposed. You supply the ISO and patch; no game-language data is included.
 
-1. Close F.E.A.R. and install/upgrade the VR mod to **v1.9.0**.
+1. Close F.E.A.R. and install/upgrade the VR mod to **v1.9.1**.
 2. Insert your original language DVD, or right-click its ISO in Windows and
    choose **Mount**. It must appear as a DVD drive. Eject other F.E.A.R. discs so
    only the intended language is mounted; keep all cabinet files available.

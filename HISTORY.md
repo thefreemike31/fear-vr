@@ -1,5 +1,12 @@
 # The road to F.E.A.R. VR by TheFreeMike
 
+## v1.9.1
+
+- Added in-launcher updates with a short release summary, verified downloads,
+  and launcher self-update. Install v1.9.1 manually once to enable the feature.
+- Restored the Classic Sticky wheel to three carried weapons plus Unarmed.
+- Increased the TactVisor head-hit pulse duration in the main campaign.
+
 ## v1.9.0
 
 Extraction Point enters the public release as a beta. The main game gains
