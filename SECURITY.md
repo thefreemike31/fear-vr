@@ -13,6 +13,19 @@ ZIP from the project's GitHub repository. The launcher checks its SHA-256
 against the digest in GitHub's release metadata before extracting it and
 starting Setup. Setup then checks the included payload again before installing.
 
+## What runs when you start the game
+
+The modded game client loads `fearvr_bridge.dll` inside F.E.A.R. The bridge
+hooks Direct3D 9 presentation in the game process to send VR frames to OpenXR.
+Setup runs separately when you install, upgrade, recover, or uninstall.
+
+On the first normal Steam VR launch, the launcher prepares the supported
+`FEAR.exe` for up to 4 GB of address space on 64-bit Windows. It verifies the
+original and prepared hashes and keeps the original beside the game as
+`FEAR.exe.fearvr-memory-original`. The uninstaller can restore that backup.
+GOG already supports the larger address space. The player guide explains how
+to restore the original and opt out. [Steam memory recovery](TROUBLESHOOTING.md#steam-memory-preparation)
+
 ## Setup and recovery
 
 The included native **F.E.A.R. VR Setup.exe**:
