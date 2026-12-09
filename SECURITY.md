@@ -1,9 +1,19 @@
 # Security and privacy
 
 F.E.A.R. VR runs locally inside the 32-bit F.E.A.R. process and submits frames
-to the active OpenXR runtime. It contains no telemetry, advertising, account
-system, updater, downloader, background service, driver, firewall change, or
-security-software exclusion.
+to the active OpenXR runtime. The mod and launcher have no telemetry,
+advertising, account system, background service, driver, firewall changes, or
+antivirus exclusions.
+
+## Launcher updates
+
+Starting with v1.9.1, opening the **F.E.A.R. VR** launcher checks GitHub over
+HTTPS for the latest public release. Choosing **Update** downloads the release
+ZIP from the project's GitHub repository. The launcher checks its SHA-256
+against the digest in GitHub's release metadata before extracting it and
+starting Setup. Setup then checks the included payload again before installing.
+
+## Setup and recovery
 
 The included native **F.E.A.R. VR Setup.exe**:
 
@@ -22,15 +32,17 @@ The included native **F.E.A.R. VR Setup.exe**:
   Steam. GOG does not receive the Steam input DLL. Other conflicting loaders
   remain rejected.
 
-Setup does not launch F.E.A.R. For a protected game folder, you can run Setup
+An update can reopen the launcher after Setup finishes. Start the game from the
+launcher when you're ready. For a protected game folder, you can run Setup
 as administrator. If setup is interrupted, reopen it for the same game folder
 and choose **Recover interrupted setup** before retrying. Keep its recovery
 backups until recovery succeeds.
 
 ## Package verification
 
-This package is not Authenticode-signed. Compare the ZIP against the
-SHA-256 published with the release before running it. The bridge, launcher, and
+The v1.9.1 Setup and launcher are unsigned. You can compare the ZIP against
+the SHA-256 published with the release to verify that it matches the official
+download. Antivirus results are a separate check. The bridge, launcher, and
 DxWrapper are PE32/x86 binaries with ASLR and DEP/NX enabled. GameClient and
 GameServer retain the original Visual C++ 7.1 compatibility toolchain and do
 not advertise those modern PE mitigations; do not mix this mod with untrusted
@@ -38,10 +50,12 @@ mods, maps, archives, or saves.
 
 ## Antivirus blocks
 
-For a Defender block or quarantined mod file, see [the troubleshooting steps
-for allowing the official download](TROUBLESHOOTING.md#download-or-antivirus-problem).
-Any allow rule or exclusion is your choice in Windows Security; Setup does not
-change antivirus settings. Keep protection enabled and exclusions narrowly scoped.
+If your antivirus blocks a file, keep protection enabled and report the mod
+version, exact filename, antivirus product, and detection name. Include the file
+SHA-256 if it's available. The v1.9.1 Setup is the exact sample shown in the
+[VirusTotal report for v1.9.1 Setup](https://www.virustotal.com/gui/file/5569859aa2472854d760b3127c2d7c15ffb57e669299f3edcb4b03170499cec0/detection).
+See [download troubleshooting](TROUBLESHOOTING.md#download-or-antivirus-problem)
+for help finding the detection details.
 
 ## Diagnostics
 
