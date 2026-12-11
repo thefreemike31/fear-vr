@@ -129,12 +129,12 @@ Meta Quest Link and Air Link are unsupported, including through SteamVR.
 
 ## First launch
 
-Use **F.E.A.R. VR.exe**, not **FEAR.exe** or an existing store shortcut that starts
-the flat game. You can make a desktop shortcut to the VR executable. Leave it
-beside the installed game; do not move the executable itself to the desktop.
+Open **F.E.A.R. VR** from the Desktop or Start menu shortcut created by Setup,
+or open **F.E.A.R. VR.exe** in the installed game folder.
 
 Choose **16:9 - cropped view**, **Native - full view**, or **Off - headset only**,
-then select **Play in VR**. Fill is the first-run default. **Play in VR** saves
+then select **F.E.A.R. (Main Game)**, shown as **Play in VR** when the expansion
+is unavailable. Fill is the first-run default. Starting the main game saves
 your choice; canceling or previewing does not. These choices affect the desktop
 mirror, not the headset. See [mirror choices and OBS](#recording-with-obs).
 **Controls** opens the player guide; **Open log folder** opens support logs.
@@ -145,19 +145,19 @@ Wake both controllers before launch. In **Options > VR Settings**, review
 Projection follows the headset automatically. Start with **100% View Width**.
 The initial movement mode is running; turning speed and comfort are adjustable.
 
-For later versions, follow that release's notes, download its complete ZIP,
-verify it, extract it into a new folder, and use **Upgrade**. Do not manually
-mix DLLs from different releases.
+For future updates, use [Update in the launcher](#update-from-the-launcher).
 
 ## Steam installation and startup
 
 On the first normal Steam VR start, the launcher prepares the verified original
 executable for up to 4 GB of address space on 64-bit Windows, then continues into
-VR automatically. Press **Play in VR** once and let it finish. Keep
+VR automatically. Select the main game once and let it finish. Keep
 **FEAR.exe.fearvr-memory-original**, the original backup beside FEAR.exe.
-GOG already supports the larger address space; its executable is unchanged.
-See [memory recovery](TROUBLESHOOTING.md#steam-memory-preparation) for opt-out
-and restoration. Do not apply a separate 4 GB patch or combine executable mods.
+GOG already supports the larger address space. Both editions handle this
+without a separate 4 GB patch.
+If the launcher reports a memory preparation or handoff error, follow the
+[Steam startup log steps](TROUBLESHOOTING.md#steam-startup-or-handoff-failure).
+For an intentional rollback, see [restore the original Steam executable](TROUBLESHOOTING.md#optional-rollback-to-the-original-steam-executable).
 
 If Setup detects multiple copies, select the Steam base-game folder you intend
 to test. Keep the original store executable. Sign into Steam with the owning

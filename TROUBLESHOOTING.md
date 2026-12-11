@@ -12,9 +12,9 @@ maintained separately. Old release notes describe historical behavior.
 1. Use the verified GOG or Steam base game on Windows 10/11. Confirm it works without
    the VR mod. The verified Extraction Point expansion is available in beta when installed in the main game folder.
 2. Download the official ZIP and extract the entire archive into a new
-   folder. Keep **setup-files** beside Setup. See [the download steps](INSTALLATION.md#download-and-verify).
-3. Use **F.E.A.R. VR.exe** in the installed game folder. A store shortcut or
-   **FEAR.exe** can start the flat game instead.
+   folder. Keep **setup-files** beside Setup. See [the download steps](INSTALLATION.md#download).
+3. Open **F.E.A.R. VR** from the Desktop or Start menu shortcut created by Setup,
+   or open **F.E.A.R. VR.exe** in the installed game folder.
 4. Connect and wake the headset and both controllers before launching. Choose
    either VDXR or SteamVR using [the connection instructions](INSTALLATION.md#connect-the-headset).
 5. For a clean baseline, remove independently added overlays/wrappers using
@@ -26,6 +26,7 @@ maintained separately. Old release notes describe historical behavior.
 | Launcher reports a blocked or missing update file | [Launcher update was interrupted](#launcher-update-was-interrupted) |
 | Defender blocks the mod, or Setup says a file is missing | [Allow the official mod](#download-or-antivirus-problem) |
 | Install/upgrade/recovery error | [Setup](#setup-stops-or-recovery-fails) |
+| Steam memory preparation or VR startup handoff error | [Steam startup](#steam-startup-or-handoff-failure) |
 | Launcher error or monitor-only game | [Startup](#launcher-error-or-game-only-on-the-monitor) |
 | SteamVR: headset audio, picture only on monitor | [VIVE OpenXR layers](#steamvr-audio-in-the-headset-game-only-on-the-monitor-vive-layers) |
 | Always starts flat despite correct VR setup | [ReShade OpenXR conflict](#always-starts-flat-reshade-openxr-conflict) |
@@ -226,22 +227,31 @@ The enable/disable values follow the [Khronos OpenXR loader specification](https
 
 ## Steam startup or handoff failure
 
-Sign into the Steam account that owns the base game. Start the VR launcher from
-the same game folder registered with Steam, and leave it open while Steam starts
-F.E.A.R. Close the failed game/launcher and retry after correcting the reported
-problem. Do not replace the Steam executable with the GOG executable or apply
-DRM/LAA patches. A copied Steam folder outside its registered library is rejected.
+**“Steam memory preparation could not verify the game.”** The launcher recognized
+the Steam installation. It stopped before changing **FEAR.exe** because it never
+received a verified result from the game's input component.
 
-If Setup reports a conflicting loader, use that mod's own removal instructions
-or select a clean installation. Verifying Steam files does not remove additional
-mod DLLs. Long level loads are a known Steam limitation; hangs and startup errors
-should still be reported with the exact error and launcher log.
+**“Steam did not complete the VR startup handoff.”** The launcher asked Steam to
+start F.E.A.R. and waited for the mod inside the game to acknowledge its VR
+settings. That acknowledgement never arrived. If Steam showed a prompt, include
+its exact text in your report.
+
+For either error, save the logs **before pressing Play again**. In the normal
+**F.E.A.R. VR** launcher, click **Open log folder**, or open the game folder directly.
+Copy **FEARVR-Launcher.log** and **FEARVR-Startup.log** from that attempt. Send
+the copies with the error and the mod version, even if the startup log contains
+only launcher messages. If you saw both errors on different attempts, say which
+one the saved logs are from.
+
+If the launcher specifically says the folder is **not registered with Steam**,
+open the base game's installed folder through Steam and select that folder in
+Setup. If Setup names a conflicting loader, follow that mod's removal instructions.
+Steam file verification can leave extra mod DLLs in place.
 
 ## SteamVR runtime-selection edge case
 
-Upgrade to **v1.9.0** and start through **F.E.A.R. VR.exe**. Some startup
-environments supply SteamVR's 64-bit OpenXR runtime to this 32-bit game. The
-launcher now validates that selection and uses a valid neighboring 32-bit
+Some startup environments supply SteamVR's 64-bit OpenXR runtime to this
+32-bit game. In **v1.9.0 and later**, the launcher checks that selection and uses a valid neighboring 32-bit
 SteamVR runtime. Missing or invalid counterparts produce a repair message before
 the game starts; repair/update the SteamVR installation and retry. Do not point
 the game at a 64-bit runtime or change global settings just to work around this.
@@ -254,19 +264,13 @@ resolve every possible SteamVR launch problem.
 
 ## Steam memory preparation
 
-The first normal Steam **Play in VR** prepares the verified original executable
+The first normal launch of the Steam main game prepares the verified original executable
 for up to 4 GB of address space on 64-bit Windows, then starts VR automatically.
 Allow that one-time process to finish. Keep **FEAR.exe.fearvr-memory-original**
 beside FEAR.exe; it is the original backup. No separate 4 GB patch or EchoPatch
 installation is required. GOG's executable stays unchanged.
 
-If preparation fails, preserve **FEARVR-Launcher.log** and the exact error.
-Do not replace FEAR.exe with a downloaded executable. To restore and opt out,
-close the game and create a Windows shortcut to **F.E.A.R. VR.exe**; in its
-Properties, append ** --restore-memory** after the closing quote in Target,
-then run that shortcut. It restores the supported prepared executable from the
-verified backup and creates **fearvr-memory-disabled.flag**. Remove that flag
-only if you want normal startup to prepare the executable again.
+If preparation fails, follow the [Steam startup log steps](#steam-startup-or-handoff-failure).
 
 The current uninstaller restores the original when its verified backup exists.
 Before downgrading to a pre-memory-support installer, uninstall the current mod
@@ -278,6 +282,22 @@ not a universal memory fix. Keep render resolution reasonable and report the
 level, settings and repeat rate for remaining failures. The game stays 32-bit.
 A known native cleanup crash after choosing Quit predates this change and is
 still unresolved; report it separately from an in-game crash or loading failure.
+
+### Optional rollback to the original Steam executable
+
+Use this only if you want to turn off automatic memory preparation for future
+launches. Close the game and launcher, open PowerShell in the installed game
+folder and run this once.
+
+```powershell
+& '.\F.E.A.R. VR.exe' --restore-memory
+```
+
+If the executable was prepared, the launcher restores it from the verified
+backup. If it is already original, it stays in place. On success the launcher
+creates **fearvr-memory-disabled.flag** and exits. For the next play session,
+open **F.E.A.R. VR** normally. To enable preparation again, remove just
+**fearvr-memory-disabled.flag** from the game folder.
 
 ## Black, frozen, boxed, or distorted headset view
 
